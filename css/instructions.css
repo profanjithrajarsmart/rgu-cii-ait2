@@ -1,0 +1,425 @@
+/* ============================================================
+   INSTRUCTIONS / GUIDELINES PAGE — SPECIFIC STYLES
+   ============================================================ */
+
+/* ─── HERO & ALERTS ──────────────────────────────────────────── */
+.instr-hero {
+  position: relative;
+  overflow: hidden;
+}
+.instr-alert {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 20px;
+  border-radius: 99px;
+  background: rgba(255, 165, 0, 0.1);
+  border: 1px solid rgba(255, 165, 0, 0.25);
+  font-size: 13.5px;
+  color: #ffa500;
+  margin-top: 24px;
+}
+
+/* ─── LAYOUT ─────────────────────────────────────────────────── */
+.instr-layout {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  gap: 40px;
+  align-items: start;
+}
+.instr-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: 100px;
+}
+.instr-main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ─── SIDEBAR NAVIGATION ──────────────────────────────────────── */
+.instr-nav-card {
+  padding: 24px 16px;
+}
+.in-title {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  padding-left: 14px;
+}
+.in-link {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-light);
+  font-weight: 500;
+  transition: var(--transition);
+  margin-bottom: 4px;
+}
+.in-link:last-child {
+  margin-bottom: 0;
+}
+.in-link:hover {
+  color: var(--cyan);
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateX(4px);
+}
+
+/* Download Card */
+.instr-download-card {
+  padding: 24px;
+  text-align: center;
+}
+.idc-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+.idc-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 6px;
+}
+.idc-desc {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ─── MAIN CONTENT SECTIONS ──────────────────────────────────── */
+.instr-section {
+  padding: 32px;
+}
+.is-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border-glass);
+  padding-bottom: 20px;
+}
+.is-icon {
+  font-size: 32px;
+  line-height: 1;
+}
+.is-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-white);
+  margin-bottom: 4px;
+}
+.is-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.instr-note {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  border-radius: var(--radius-sm);
+  background: rgba(0, 212, 255, 0.05);
+  border: 1px solid rgba(0, 212, 255, 0.15);
+  font-size: 13.5px;
+  color: var(--text-light);
+  line-height: 1.6;
+  margin-top: 24px;
+}
+.instr-note span:first-child {
+  font-size: 18px;
+}
+
+/* Laptop Grid */
+.req-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.req-item {
+  padding: 18px;
+  border-radius: var(--radius-sm);
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid var(--border-glass);
+  position: relative;
+}
+.req-label {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 99px;
+}
+.required-badge {
+  background: rgba(255, 107, 107, 0.15);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+.recommended-badge {
+  background: rgba(31, 111, 235, 0.15);
+  color: var(--cyan);
+  border: 1px solid rgba(31, 111, 235, 0.3);
+}
+.req-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.req-val {
+  font-size: 14.5px;
+  color: var(--text-white);
+  font-weight: 600;
+  line-height: 1.4;
+  padding-right: 60px;
+}
+.software-list {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-glass);
+}
+.sw-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 12px;
+}
+.sw-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* Internet & Guidelines lists */
+.instr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.il-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14.5px;
+  line-height: 1.6;
+}
+.il-item span:first-child {
+  font-size: 16px;
+  width: 20px;
+  flex-shrink: 0;
+}
+.il-green {
+  color: var(--text-light);
+}
+.il-red {
+  color: var(--text-muted);
+}
+
+/* Batch Table */
+.batch-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-glass);
+}
+
+/* Checkin Steps */
+.checkin-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.ci-step {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.02);
+  padding: 18px 24px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-glass);
+}
+.ci-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--secondary), var(--cyan));
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14.5px;
+  flex-shrink: 0;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.4);
+}
+.ci-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 4px;
+}
+.ci-desc {
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* Dos and Don'ts */
+.dos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.dos-col {
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+}
+.dos-header {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.green-header {
+  background: rgba(0, 200, 100, 0.15);
+  color: #00c864;
+  border-bottom: 1px solid rgba(0, 200, 100, 0.25);
+}
+.red-header {
+  background: rgba(255, 107, 107, 0.15);
+  color: #ff6b6b;
+  border-bottom: 1px solid rgba(255, 107, 107, 0.25);
+}
+.dos-list {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(0, 0, 0, 0.15);
+}
+.dos-item {
+  font-size: 13.5px;
+  line-height: 1.5;
+  padding-left: 20px;
+  position: relative;
+}
+.dos-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 7px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.dos-item.green {
+  color: var(--text-light);
+}
+.dos-item.green::before {
+  background: #00c864;
+}
+.dos-item.red {
+  color: var(--text-muted);
+}
+.dos-item.red::before {
+  background: #ff6b6b;
+}
+
+/* Food Schedule */
+.food-schedule {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.food-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-glass);
+}
+.food-time {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--cyan);
+  font-family: var(--font-mono);
+  width: 80px;
+}
+.food-name {
+  font-size: 14.5px;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* Emergency Contacts */
+.emergency-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.em-card {
+  padding: 20px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-glass);
+  text-align: center;
+  transition: var(--transition);
+}
+.em-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 107, 107, 0.2);
+}
+.em-icon {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.em-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--text-white);
+  margin-bottom: 4px;
+}
+.em-phone {
+  font-size: 13.5px;
+  color: var(--cyan);
+  font-weight: 600;
+  font-family: var(--font-mono);
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .instr-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .instr-sidebar {
+    position: static;
+  }
+}
+@media (max-width: 768px) {
+  .req-grid {
+    grid-template-columns: 1fr;
+  }
+  .dos-grid {
+    grid-template-columns: 1fr;
+  }
+  .emergency-grid {
+    grid-template-columns: 1fr;
+  }
+  .instr-section {
+    padding: 24px 16px;
+  }
+}

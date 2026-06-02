@@ -1,0 +1,304 @@
+/* ============================================================
+   IDEA BANK PAGE — SPECIFIC STYLES
+   ============================================================ */
+
+/* ─── HERO STATS ─────────────────────────────────────────────── */
+.ideas-hero {
+  position: relative;
+  overflow: hidden;
+}
+.ib-stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 32px;
+}
+.ib-stat {
+  text-align: center;
+}
+.ib-stat-num {
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--accent-light);
+  font-family: var(--font-mono);
+}
+.ib-stat-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-top: 4px;
+}
+
+/* ─── FILTER & SEARCH BAR ────────────────────────────────────── */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 24px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-glass);
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+.filter-label {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+.filter-btns {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 99px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-light);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-glass);
+  transition: var(--transition);
+}
+.filter-btn:hover {
+  color: var(--text-white);
+  background: rgba(255, 255, 255, 0.08);
+}
+.filter-btn.active {
+  background: linear-gradient(135deg, var(--accent), var(--secondary));
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 0 15px rgba(123, 47, 247, 0.35);
+}
+.ideas-search {
+  max-width: 300px;
+  width: 100%;
+}
+.ideas-search .form-control {
+  padding: 10px 16px;
+  font-size: 13.5px;
+  border-radius: 99px;
+}
+
+/* ─── IDEAS GRID & CARDS ──────────────────────────────────────── */
+.ideas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.idea-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  pointer-events: all;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.ic-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.ic-domain-badge {
+  font-size: 11px;
+}
+.ic-dept {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cyan);
+}
+.ic-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--text-white);
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+.ic-team {
+  display: flex;
+  align-items: center;
+  gap: -8px; /* overlapping avatars */
+  margin-bottom: 20px;
+}
+.ic-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--secondary), var(--accent));
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--bg-dark);
+  margin-left: -6px;
+}
+.ic-avatar:first-child {
+  margin-left: 0;
+}
+.ic-team-name {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-left: 12px;
+}
+.ic-section {
+  margin-bottom: 16px;
+}
+.ic-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+.ic-section p {
+  font-size: 13.5px;
+  color: var(--text-light);
+  line-height: 1.6;
+}
+.ic-tech {
+  margin-bottom: 24px;
+  margin-top: auto;
+}
+.ic-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.ic-tags .badge {
+  font-size: 10px;
+  padding: 2px 8px;
+}
+.ic-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border-glass);
+  padding-top: 16px;
+}
+.ic-likes {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+/* Submit Idea CTA */
+.submit-idea-cta {
+  padding: 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, rgba(123, 47, 247, 0.05) 0%, rgba(31, 111, 235, 0.03) 100%);
+}
+.si-icon {
+  font-size: 44px;
+  margin-bottom: 16px;
+  animation: float2 3s ease-in-out infinite;
+}
+.si-title {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-white);
+  margin-bottom: 8px;
+}
+.si-desc {
+  font-size: 14.5px;
+  color: var(--text-muted);
+  max-width: 500px;
+  margin: 0 auto 24px;
+  line-height: 1.6;
+}
+
+/* ─── MODAL OVERLAYS ─────────────────────────────────────────── */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: rgba(4, 9, 26, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  transition: opacity 0.3s ease;
+}
+.modal-box {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px;
+  position: relative;
+  background: rgba(10, 31, 68, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 12px 50px rgba(0, 0, 0, 0.5);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+.modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: var(--transition);
+}
+.modal-close:hover {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  transform: rotate(90deg);
+}
+.modal-title {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--text-white);
+  margin-bottom: 6px;
+  background: linear-gradient(135deg, var(--accent-light), var(--cyan));
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.modal-subtitle {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+/* ─── RESPONSIVE ─────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .ideas-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 768px) {
+  .ideas-grid {
+    grid-template-columns: 1fr;
+  }
+  .filter-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .ideas-search {
+    max-width: 100%;
+  }
+  .ib-stats-row {
+    gap: 20px;
+  }
+  .modal-box {
+    padding: 24px;
+  }
+}

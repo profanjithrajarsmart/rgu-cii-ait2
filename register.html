@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Registration | AI Tiruvizha 2026</title>
+  <meta name="description" content="Register for AI Tiruvizha 2026 — Free registration for final year students of Rathinam Global University."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/register.css"/>
+</head>
+<body>
+<div class="star-field"></div>
+<div class="grid-overlay"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" class="nav-univ-logo" style="height:38px; border-radius:6px; background:#fff; padding:2px;"/>
+      <div class="nav-logo">AI</div>
+      <div class="nav-brand-text">
+        <div class="title-en">AI Tiruvizha 2026</div>
+        <div class="title-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="register.html" class="active">Register</a>
+      <a href="instructions.html">Instructions</a>
+      <a href="ideas.html">Idea Bank</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="portal.html" class="btn btn-secondary btn-sm" style="border-radius:99px;">Portal Login</a>
+    </div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Home</a>
+  <a href="events.html">📅 Events</a>
+  <a href="register.html">📝 Register</a>
+  <a href="instructions.html">📜 Instructions</a>
+  <a href="portal.html">🔐 Training Portal</a>
+  <a href="contact.html">📩 Contact</a>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- Page Hero -->
+  <section class="page-hero reg-hero">
+    <div class="orb orb-1" style="top:-80px;right:10%;"></div>
+    <div class="container">
+      <div class="section-label" style="margin:0 auto 16px;">Free Registration</div>
+      <h1 class="page-hero-title">
+        <span class="grad-text-blue">Register</span> for AI Tiruvizha 2026
+      </h1>
+      <p class="page-hero-subtitle">Join 700+ final year students for a transformative 2-day AI innovation festival on 04 & 05 June 2026.</p>
+      <div class="reg-meta-row">
+        <span class="badge badge-green">✅ Free Entry</span>
+        <span class="badge badge-cyan">📅 04–05 June 2026</span>
+        <span class="badge badge-purple">🏛️ Rathinam Global University</span>
+        <span class="badge badge-blue">📜 Certificate Provided</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration Steps & Form -->
+  <section class="section" style="padding-top:60px;">
+    <div class="container">
+      <div class="reg-layout">
+
+        <!-- LEFT: Steps + Info -->
+        <div class="reg-sidebar">
+          <!-- Steps -->
+          <div class="glass-card steps-card fade-up">
+            <h3 class="steps-title">How to Register</h3>
+            <div class="steps-list">
+              <div class="step-item" id="step-indicator-1">
+                <div class="step-num active">1</div>
+                <div class="step-info">
+                  <div class="step-name">Personal Details</div>
+                  <div class="step-desc">Name, department & year</div>
+                </div>
+              </div>
+              <div class="step-connector"></div>
+              <div class="step-item" id="step-indicator-2">
+                <div class="step-num">2</div>
+                <div class="step-info">
+                  <div class="step-name">Contact Info</div>
+                  <div class="step-desc">Email & mobile verification</div>
+                </div>
+              </div>
+              <div class="step-connector"></div>
+              <div class="step-item" id="step-indicator-3">
+                <div class="step-num">3</div>
+                <div class="step-info">
+                  <div class="step-name">Confirm & Submit</div>
+                  <div class="step-desc">Review & get your ID</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live counter -->
+          <div class="glass-card reg-counter-card fade-up" data-delay="100">
+            <div class="rc-label">Live Registrations</div>
+            <div class="rc-num" id="liveRegCount">312</div>
+            <div class="rc-bar"><div class="rc-fill" style="width:44.6%"></div></div>
+            <div class="rc-sub">312 of 700 spots filled · Hurry!</div>
+          </div>
+
+          <!-- Info Card -->
+          <div class="glass-card reg-info-card fade-up" data-delay="200">
+            <h4 class="ri-title">🎒 What to Bring</h4>
+            <ul class="ri-list">
+              <li>💻 Laptop (mandatory)</li>
+              <li>🔌 Charger & power bank</li>
+              <li>🪪 College ID card</li>
+              <li>📝 Registration confirmation email</li>
+              <li>📓 Notebook & pen</li>
+            </ul>
+          </div>
+
+          <!-- QR Code -->
+          <div class="glass-card reg-qr-card fade-up" data-delay="300">
+            <div class="rq-label">Share this registration link</div>
+            <div id="qrContainer"></div>
+            <button class="btn btn-secondary btn-sm" onclick="copyToClipboard('https://aitiruvizha.rathinam.in/register')" style="margin-top:12px;border-radius:99px;">
+              📋 Copy Link
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT: Registration Form -->
+        <div class="reg-form-wrap fade-up" data-delay="100">
+          <!-- Progress Bar -->
+          <div class="form-progress">
+            <div class="fp-bar"><div class="fp-fill" id="progressFill" style="width:33%"></div></div>
+            <div class="fp-steps">
+              <span class="fp-step active" data-step="1">1</span>
+              <span class="fp-step" data-step="2">2</span>
+              <span class="fp-step" data-step="3">3</span>
+            </div>
+          </div>
+
+          <div class="glass-card reg-form-card">
+            <form id="registrationForm" novalidate>
+
+              <!-- STEP 1: Personal Info -->
+              <div class="form-step" id="formStep1">
+                <div class="form-step-header">
+                  <div class="fsh-num">Step 1 of 3</div>
+                  <h2 class="fsh-title">Personal Information</h2>
+                  <p class="fsh-desc">Please fill in your academic details accurately.</p>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="firstName">First Name *</label>
+                    <input type="text" id="firstName" class="form-control" placeholder="e.g. Priya" required/>
+                    <div class="form-error">Please enter your first name</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="lastName">Last Name *</label>
+                    <input type="text" id="lastName" class="form-control" placeholder="e.g. Raghunathan" required/>
+                    <div class="form-error">Please enter your last name</div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="regNumber">Register Number *</label>
+                  <input type="text" id="regNumber" class="form-control" placeholder="e.g. RGU22CSE0045" required/>
+                  <div class="form-hint">Your official college register number</div>
+                  <div class="form-error">Please enter a valid register number</div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label class="form-label" for="department">Department *</label>
+                    <select id="department" class="form-control" required>
+                      <option value="" disabled selected>Select Department</option>
+                      <option value="CSE">Computer Science & Engineering</option>
+                      <option value="IT">Information Technology</option>
+                      <option value="ECE">Electronics & Communication</option>
+                      <option value="EEE">Electrical & Electronics</option>
+                      <option value="MECH">Mechanical Engineering</option>
+                      <option value="CIVIL">Civil Engineering</option>
+                      <option value="AIDS">AI & Data Science</option>
+                      <option value="AIML">AI & Machine Learning</option>
+                      <option value="CSBS">CS & Business Systems</option>
+                      <option value="MBA">MBA</option>
+                      <option value="MCA">MCA</option>
+                      <option value="OTHER">Other</option>
+                    </select>
+                    <div class="form-error">Please select your department</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="year">Year of Study *</label>
+                    <select id="year" class="form-control" required>
+                      <option value="" disabled selected>Select Year</option>
+                      <option value="4th">4th Year (Final Year)</option>
+                      <option value="3rd">3rd Year</option>
+                      <option value="2nd">2nd Year</option>
+                    </select>
+                    <div class="form-error">Please select your year</div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="batch">Batch / Section *</label>
+                  <input type="text" id="batch" class="form-control" placeholder="e.g. 2022–2026, Section A"/>
+                  <div class="form-error">Please enter your batch</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="aiExperience">AI Experience Level</label>
+                  <select id="aiExperience" class="form-control">
+                    <option value="beginner">🌱 Beginner — No prior experience</option>
+                    <option value="intermediate">⚡ Intermediate — Basic Python & ML knowledge</option>
+                    <option value="advanced">🚀 Advanced — Project-level experience</option>
+                  </select>
+                </div>
+
+                <button type="button" class="btn btn-primary w-100" id="nextStep1" onclick="nextStep(1)" style="justify-content:center; margin-top:8px;">
+                  Continue to Contact Info →
+                </button>
+              </div>
+
+              <!-- STEP 2: Contact Info -->
+              <div class="form-step hidden" id="formStep2">
+                <div class="form-step-header">
+                  <div class="fsh-num">Step 2 of 3</div>
+                  <h2 class="fsh-title">Contact Information</h2>
+                  <p class="fsh-desc">We'll use this to send your registration confirmation and updates.</p>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email">Email Address *</label>
+                  <div class="input-with-btn">
+                    <input type="email" id="email" class="form-control" placeholder="yourname@example.com" required/>
+                    <button type="button" class="verify-btn" id="sendOtpBtn" onclick="sendOTP()">Send OTP</button>
+                  </div>
+                  <div class="form-hint">Confirmation will be sent to this email</div>
+                  <div class="form-error" id="emailError">Please enter a valid email address</div>
+                </div>
+
+                <div class="form-group" id="otpGroup" style="display:none;">
+                  <label class="form-label" for="otp">Email OTP *</label>
+                  <div class="otp-inputs">
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp1"/>
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp2"/>
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp3"/>
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp4"/>
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp5"/>
+                    <input type="text" class="otp-digit form-control" maxlength="1" id="otp6"/>
+                  </div>
+                  <div class="otp-actions">
+                    <span class="otp-timer" id="otpTimer">Resend in <span id="otpCountdown">60</span>s</span>
+                    <button type="button" class="resend-btn hidden" id="resendBtn" onclick="sendOTP()">Resend OTP</button>
+                  </div>
+                  <div class="form-error" id="otpError">Please enter the OTP sent to your email</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="mobile">Mobile Number *</label>
+                  <div class="input-prefix">
+                    <span class="prefix">+91</span>
+                    <input type="tel" id="mobile" class="form-control" placeholder="9876543210" maxlength="10" required/>
+                  </div>
+                  <div class="form-error" id="mobileError">Enter a valid 10-digit Indian mobile number</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="whatsapp">WhatsApp Number</label>
+                  <div class="input-prefix">
+                    <span class="prefix">+91</span>
+                    <input type="tel" id="whatsapp" class="form-control" placeholder="Same as mobile or different"/>
+                  </div>
+                  <div class="form-hint">For event updates via WhatsApp (optional)</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="mentor">Faculty Mentor / Coordinator</label>
+                  <input type="text" id="mentor" class="form-control" placeholder="e.g. Dr. Sivakumar R"/>
+                  <div class="form-hint">Your department's faculty in-charge for this event</div>
+                </div>
+
+                <div class="form-row" style="margin-top:16px;">
+                  <button type="button" class="btn btn-secondary" onclick="prevStep(2)" style="justify-content:center;">← Back</button>
+                  <button type="button" class="btn btn-primary" onclick="nextStep(2)" style="justify-content:center;">Review & Submit →</button>
+                </div>
+              </div>
+
+              <!-- STEP 3: Review & Submit -->
+              <div class="form-step hidden" id="formStep3">
+                <div class="form-step-header">
+                  <div class="fsh-num">Step 3 of 3</div>
+                  <h2 class="fsh-title">Review & Confirm</h2>
+                  <p class="fsh-desc">Please verify your details before submitting.</p>
+                </div>
+
+                <div class="review-card" id="reviewContent">
+                  <!-- Populated dynamically -->
+                </div>
+
+                <div class="form-group" style="margin-top:20px;">
+                  <label class="form-label" for="hearAbout">How did you hear about this event?</label>
+                  <select id="hearAbout" class="form-control">
+                    <option value="college">College Notice Board</option>
+                    <option value="faculty">Faculty / Mentor</option>
+                    <option value="friend">Friend / Classmate</option>
+                    <option value="social">Social Media</option>
+                    <option value="email">Email</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label checkbox-label">
+                    <input type="checkbox" id="termsCheck" class="form-check"/>
+                    <span>I agree to the <a href="#" style="color:var(--cyan);">Terms & Conditions</a> and confirm that all provided information is accurate.</span>
+                  </label>
+                  <div class="form-error" id="termsError">Please accept the terms to continue</div>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label checkbox-label">
+                    <input type="checkbox" id="laptopCheck" class="form-check" checked/>
+                    <span>I will bring my laptop on both days of the event.</span>
+                  </label>
+                </div>
+
+                <div class="form-row" style="margin-top:16px;">
+                  <button type="button" class="btn btn-secondary" onclick="prevStep(3)" style="justify-content:center;">← Back</button>
+                  <button type="submit" class="btn btn-primary" id="submitBtn" style="justify-content:center;">
+                    <span id="submitText">🎯 Complete Registration</span>
+                    <div class="spinner hidden" id="submitSpinner"></div>
+                  </button>
+                </div>
+              </div>
+
+            </form>
+          </div>
+
+          <!-- Success Screen (hidden until submit) -->
+          <div class="glass-card reg-success hidden" id="regSuccess">
+            <div class="success-anim">🎉</div>
+            <h2 class="success-title">Registration Successful!</h2>
+            <p class="success-subtitle">Welcome to AI Tiruvizha 2026! Your registration has been confirmed.</p>
+            <div class="success-id" id="successRegId">REG-AIT2026-XXXX</div>
+            <div class="success-info-grid">
+              <div class="sig-item">
+                <div class="sig-icon">📅</div>
+                <div class="sig-text">04 & 05 June 2026</div>
+              </div>
+              <div class="sig-item">
+                <div class="sig-icon">📧</div>
+                <div class="sig-text">Confirmation sent to email</div>
+              </div>
+              <div class="sig-item">
+                <div class="sig-icon">📱</div>
+                <div class="sig-text">SMS & WhatsApp alert sent</div>
+              </div>
+              <div class="sig-item">
+                <div class="sig-icon">🪪</div>
+                <div class="sig-text">E-Pass in confirmation email</div>
+              </div>
+            </div>
+            <div class="success-actions">
+              <a href="index.html" class="btn btn-primary">🏠 Back to Home</a>
+              <a href="portal.html" class="btn btn-secondary">🔐 Access Portal</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Registration <span>FAQ</span></h2>
+      </div>
+      <div class="faq-grid">
+        <div class="accordion-item glass-card fade-up">
+          <div class="accordion-header">
+            <span>Who can register for AI Tiruvizha 2026?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">Final year students of all departments from Rathinam Global University are eligible. Students from 2nd and 3rd year may also register based on availability.</div>
+        </div>
+        <div class="accordion-item glass-card fade-up" data-delay="80">
+          <div class="accordion-header">
+            <span>Is registration free?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">Yes! Registration is completely free. Lunch and refreshments will also be provided on both days by the university.</div>
+        </div>
+        <div class="accordion-item glass-card fade-up" data-delay="160">
+          <div class="accordion-header">
+            <span>Do I need prior AI knowledge?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">No prior AI knowledge is required! Sessions are structured from beginner to advanced. Just bring your curiosity and your laptop.</div>
+        </div>
+        <div class="accordion-item glass-card fade-up" data-delay="240">
+          <div class="accordion-header">
+            <span>Will I receive a certificate?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">Yes! All participants who attend both days will receive an official participation certificate from Rathinam Global University and CII.</div>
+        </div>
+        <div class="accordion-item glass-card fade-up" data-delay="320">
+          <div class="accordion-header">
+            <span>Can I register as a team?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">Individual registration is required. However, you can form teams (3–5 members) for the hackathon on Day 2 after registration.</div>
+        </div>
+        <div class="accordion-item glass-card fade-up" data-delay="400">
+          <div class="accordion-header">
+            <span>What if I registered but can't attend?</span>
+            <span class="acc-icon">+</span>
+          </div>
+          <div class="accordion-body">Please notify us at aitiruvizha@rathinam.in at least 24 hours before the event so we can reallocate your spot to a waitlisted student.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /page-wrapper -->
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" style="height:44px; border-radius:6px; margin-bottom:16px; background:#fff; padding:3px; display:inline-block;"/>
+        <div class="footer-brand-name">AI Tiruvizha 2026</div>
+        <div class="footer-brand-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+        <p class="footer-desc">Rathinam Global University · School of QSC & AI · Centre for Innovation and Incubation</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="events.html">Events</a><a href="register.html">Register</a><a href="portal.html">Portal</a></div></div>
+      <div class="footer-col"><h4>Support</h4><div class="footer-links"><a href="instructions.html">Instructions</a><a href="contact.html">Contact</a><a href="#">FAQ</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="mailto:aitiruvizha@rathinam.in">aitiruvizha@rathinam.in</a><a href="tel:+914224541414">+91 422 454 1414</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Rathinam Global University. AI Tiruvizha 2026.</div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top">↑</button>
+
+<script src="js/main.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Idea Bank | AI Tiruvizha 2026</title>
+  <meta name="description" content="Explore AI innovation ideas from students across all departments — AI Tiruvizha 2026 Idea Bank."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/ideas.css"/>
+</head>
+<body>
+<div class="star-field"></div>
+<div class="grid-overlay"></div>
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" class="nav-univ-logo" style="height:38px; border-radius:6px; background:#fff; padding:2px;"/>
+      <div class="nav-logo">AI</div>
+      <div class="nav-brand-text">
+        <div class="title-en">AI Tiruvizha 2026</div>
+        <div class="title-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="events.html">Events</a><a href="register.html">Register</a>
+      <a href="instructions.html">Instructions</a><a href="ideas.html" class="active">Idea Bank</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta"><a href="register.html" class="btn-nav-register">Register Now</a></div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Home</a><a href="events.html">📅 Events</a><a href="register.html">📝 Register</a>
+  <a href="ideas.html">💡 Idea Bank</a><a href="contact.html">📩 Contact</a>
+</nav>
+
+<div class="page-wrapper">
+  <section class="page-hero ideas-hero">
+    <div class="orb orb-1" style="top:-100px;left:0;"></div>
+    <div class="orb orb-2" style="bottom:0;right:0;"></div>
+    <div class="container">
+      <div class="section-label" style="margin:0 auto 16px;">Innovation Hub</div>
+      <h1 class="page-hero-title">💡 <span class="grad-text-purple">Idea Bank</span></h1>
+      <p class="page-hero-subtitle">Discover AI-powered solutions proposed by students across departments. Get inspired, collaborate, and build the future at AI Tiruvizha 2026!</p>
+      <div class="ib-stats-row">
+        <div class="ib-stat"><div class="ib-stat-num">42</div><div class="ib-stat-label">Ideas Submitted</div></div>
+        <div class="ib-stat"><div class="ib-stat-num">8</div><div class="ib-stat-label">Departments</div></div>
+        <div class="ib-stat"><div class="ib-stat-num">5</div><div class="ib-stat-label">Domains</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:60px;">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="filter-bar fade-up">
+        <div class="filter-label">Filter by:</div>
+        <div class="filter-btns">
+          <button class="filter-btn active" data-filter="all">🌐 All Ideas</button>
+          <button class="filter-btn" data-filter="healthcare">🏥 Healthcare</button>
+          <button class="filter-btn" data-filter="agriculture">🌾 AgriTech</button>
+          <button class="filter-btn" data-filter="education">📚 EduTech</button>
+          <button class="filter-btn" data-filter="smart-city">🏙️ Smart City</button>
+          <button class="filter-btn" data-filter="fintech">💰 Fintech</button>
+        </div>
+        <div class="ideas-search">
+          <input type="text" class="form-control" id="ideaSearch" placeholder="🔍 Search ideas..." oninput="searchIdeas(this.value)"/>
+        </div>
+      </div>
+
+      <!-- Ideas Grid -->
+      <div class="ideas-grid" id="ideasGrid">
+
+        <!-- Idea 1 -->
+        <div class="idea-card glass-card fade-up" data-dept="CSE" data-domain="healthcare">
+          <div class="ic-header">
+            <div class="ic-domain-badge badge badge-blue">🏥 Healthcare</div>
+            <div class="ic-dept">CSE · Final Year</div>
+          </div>
+          <h3 class="ic-title">AI-Powered Early Cancer Detection System</h3>
+          <div class="ic-team">
+            <div class="ic-avatar">P</div><div class="ic-avatar">A</div><div class="ic-avatar">K</div>
+            <span class="ic-team-name">Team NeuralMed</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>Late-stage cancer diagnosis leads to high mortality rates in rural Tamil Nadu due to lack of accessible screening tools and trained radiologists.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>A deep learning model (ResNet-50) trained on 50,000+ medical images to detect early-stage lung and breast cancer from X-rays and mammograms with 94% accuracy.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-purple">TensorFlow</span><span class="badge badge-purple">CNN (ResNet-50)</span><span class="badge badge-blue">Streamlit</span><span class="badge badge-blue">OpenCV</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 28 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+        <!-- Idea 2 -->
+        <div class="idea-card glass-card fade-up" data-dept="IT" data-domain="agriculture">
+          <div class="ic-header">
+            <div class="ic-domain-badge badge badge-green">🌾 AgriTech</div>
+            <div class="ic-dept">IT · Final Year</div>
+          </div>
+          <h3 class="ic-title">Smart Crop Disease Detection via Mobile AI</h3>
+          <div class="ic-team">
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#00D4FF,#1F6FEB);">S</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#7B2FF7,#00D4FF);">M</div>
+            <span class="ic-team-name">Team GreenBot</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>Farmers in Coimbatore lose 30% of crops annually to undetected diseases due to limited access to agricultural experts.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>Mobile app using MobileNetV3 to identify 38 plant diseases from a smartphone photo. Works offline, supports Tamil language, and provides treatment recommendations.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-cyan">TFLite</span><span class="badge badge-cyan">MobileNetV3</span><span class="badge badge-blue">Flutter</span><span class="badge badge-green">Firebase</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 35 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+        <!-- Idea 3 -->
+        <div class="idea-card glass-card fade-up" data-dept="AIDS" data-domain="education">
+          <div class="ic-header">
+            <div class="ic-domain-badge badge badge-purple">📚 EduTech</div>
+            <div class="ic-dept">AI & DS · Final Year</div>
+          </div>
+          <h3 class="ic-title">Personalized Tamil-Language AI Tutor</h3>
+          <div class="ic-team">
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#7B2FF7,#1F6FEB);">R</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#1F6FEB,#00D4FF);">V</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#00D4FF,#7B2FF7);">N</div>
+            <span class="ic-team-name">Team TamilAI</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>Students in rural Tamil Nadu struggle with English-medium STEM education, leading to high dropout rates in engineering programs.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>An LLM-powered tutoring chatbot that explains concepts in Tamil, adapts difficulty based on student performance, and supports voice interaction using Tamil TTS/STT.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-purple">LLaMA 3</span><span class="badge badge-purple">LangChain</span><span class="badge badge-cyan">Whisper TTS</span><span class="badge badge-blue">Gradio</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 52 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+        <!-- Idea 4 -->
+        <div class="idea-card glass-card fade-up" data-dept="ECE" data-domain="smart-city">
+          <div class="ic-header">
+            <div class="ic-domain-badge badge badge-cyan">🏙️ Smart City</div>
+            <div class="ic-dept">ECE · Final Year</div>
+          </div>
+          <h3 class="ic-title">AI Traffic Management System for Coimbatore</h3>
+          <div class="ic-team">
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#00D4FF,#1F6FEB);">K</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#1F6FEB,#7B2FF7);">B</div>
+            <span class="ic-team-name">Team SmartFlow</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>Coimbatore faces daily traffic congestion at 15+ key intersections, causing 45-minute average delays during peak hours.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>YOLOv8-based real-time vehicle counting system that dynamically adjusts traffic signal timing based on actual traffic density, reducing wait times by 40%.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-cyan">YOLOv8</span><span class="badge badge-cyan">OpenCV</span><span class="badge badge-blue">Raspberry Pi</span><span class="badge badge-purple">Python</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 41 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+        <!-- Idea 5 -->
+        <div class="idea-card glass-card fade-up" data-dept="MECH" data-domain="smart-city">
+          <div class="ic-header">
+            <div class="ic-domain-badge badge badge-cyan">🏙️ Smart City</div>
+            <div class="ic-dept">Mechanical · Final Year</div>
+          </div>
+          <h3 class="ic-title">Predictive Maintenance AI for Industrial Machines</h3>
+          <div class="ic-team">
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#7B2FF7,#00D4FF);">D</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#00D4FF,#1F6FEB);">J</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#1F6FEB,#7B2FF7);">L</div>
+            <span class="ic-team-name">Team TechMech</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>Unexpected machine failures in Coimbatore's textile industry cause ₹2 crore/year in downtime losses and safety incidents.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>IoT sensor data fed into an LSTM model that predicts machine failures 72 hours in advance with 89% precision, enabling scheduled preventive maintenance.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-blue">LSTM</span><span class="badge badge-blue">IoT Sensors</span><span class="badge badge-purple">InfluxDB</span><span class="badge badge-purple">Grafana</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 19 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+        <!-- Idea 6 -->
+        <div class="idea-card glass-card fade-up" data-dept="MBA" data-domain="fintech">
+          <div class="ic-header">
+            <div class="ic-domain-badge" style="background:rgba(255,165,0,0.12);border:1px solid rgba(255,165,0,0.3);color:#ffa500;border-radius:99px;padding:4px 12px;font-size:12px;font-weight:700;">💰 Fintech</div>
+            <div class="ic-dept">MBA · Final Year</div>
+          </div>
+          <h3 class="ic-title">AI Credit Score for Unbanked Rural Populations</h3>
+          <div class="ic-team">
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#ffa500,#ff6b6b);">A</div>
+            <div class="ic-avatar" style="background:linear-gradient(135deg,#ff6b6b,#7B2FF7);">S</div>
+            <span class="ic-team-name">Team FinAI</span>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">Problem Statement</div>
+            <p>45 million rural Indians are denied microloans due to lack of credit history, despite having consistent income and repayment capability.</p>
+          </div>
+          <div class="ic-section">
+            <div class="ic-section-label">AI Solution</div>
+            <p>Alternative credit scoring using mobile usage patterns, utility bill payments, and social data to generate fair credit scores for rural customers with no banking history.</p>
+          </div>
+          <div class="ic-tech">
+            <div class="ic-section-label">Tech Stack</div>
+            <div class="ic-tags"><span class="badge badge-blue">XGBoost</span><span class="badge badge-blue">SHAP</span><span class="badge badge-cyan">FastAPI</span><span class="badge badge-cyan">PostgreSQL</span></div>
+          </div>
+          <div class="ic-footer">
+            <div class="ic-likes">❤️ 33 Likes</div>
+            <button class="btn btn-secondary btn-sm" onclick="likeIdea(this)">👍 Like</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Submit Idea CTA -->
+      <div class="submit-idea-cta glass-card fade-up mt-48">
+        <div class="si-icon">🚀</div>
+        <h3 class="si-title">Have an AI Innovation Idea?</h3>
+        <p class="si-desc">Submit your idea before the event and get a head start on the hackathon. Top ideas get mentoring sessions!</p>
+        <button class="btn btn-primary" onclick="document.getElementById('submitIdeaModal').classList.remove('hidden')">
+          💡 Submit Your Idea
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Submit Idea Modal -->
+  <div class="modal-overlay hidden" id="submitIdeaModal" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="modal-box glass-card">
+      <button class="modal-close" onclick="document.getElementById('submitIdeaModal').classList.add('hidden')">✕</button>
+      <h2 class="modal-title">💡 Submit Your Idea</h2>
+      <p class="modal-subtitle">Fill in the details below. Selected ideas will be featured in the Idea Bank!</p>
+      <form id="ideaForm" onsubmit="submitIdea(event)">
+        <div class="form-group">
+          <label class="form-label">Idea Title *</label>
+          <input type="text" class="form-control" id="ideaTitle" placeholder="e.g. AI-powered Water Quality Monitor" required/>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Domain *</label>
+            <select class="form-control" id="ideaDomain" required>
+              <option value="">Select Domain</option>
+              <option value="healthcare">🏥 Healthcare</option>
+              <option value="agriculture">🌾 AgriTech</option>
+              <option value="education">📚 EduTech</option>
+              <option value="smart-city">🏙️ Smart City</option>
+              <option value="fintech">💰 Fintech</option>
+              <option value="other">🌐 Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Department *</label>
+            <input type="text" class="form-control" id="ideaDept" placeholder="e.g. CSE" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Problem Statement *</label>
+          <textarea class="form-control" id="ideaProblem" rows="3" placeholder="Describe the problem your idea solves..." required style="resize:vertical;"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your AI Solution *</label>
+          <textarea class="form-control" id="ideaSolution" rows="3" placeholder="Explain your AI-powered solution..." required style="resize:vertical;"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Tech Stack</label>
+          <input type="text" class="form-control" id="ideaTech" placeholder="e.g. Python, TensorFlow, Streamlit"/>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Team Name & Your Registration ID</label>
+          <input type="text" class="form-control" id="ideaTeam" placeholder="Team Name | REG-AIT2026-XXXX"/>
+        </div>
+        <button type="submit" class="btn btn-primary w-100" style="justify-content:center;margin-top:8px;">
+          🚀 Submit Idea
+        </button>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" style="height:44px; border-radius:6px; margin-bottom:16px; background:#fff; padding:3px; display:inline-block;"/>
+        <div class="footer-brand-name">AI Tiruvizha 2026</div>
+        <div class="footer-brand-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+        <p class="footer-desc">Rathinam Global University · School of QSC & AI · CII</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="events.html">Events</a><a href="register.html">Register</a><a href="portal.html">Portal</a></div></div>
+      <div class="footer-col"><h4>Explore</h4><div class="footer-links"><a href="ideas.html">Idea Bank</a><a href="gallery.html">Gallery</a><a href="instructions.html">Instructions</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="mailto:aitiruvizha@rathinam.in">aitiruvizha@rathinam.in</a><a href="tel:+914224541414">+91 422 454 1414</a></div></div>
+    </div>
+    <div class="footer-bottom"><div>© 2026 Rathinam Global University. AI Tiruvizha 2026.</div></div>
+  </div>
+</footer>
+<button id="backToTop" class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+<script>
+function likeIdea(btn) {
+  const footer = btn.closest('.ic-footer');
+  const likesEl = footer.querySelector('.ic-likes');
+  const num = parseInt(likesEl.textContent.match(/\d+/)[0]) + 1;
+  likesEl.textContent = `❤️ ${num} Likes`;
+  btn.textContent = '✅ Liked';
+  btn.disabled = true;
+  showToast('Idea liked! Keep the innovation spirit alive 🚀', 'success', 2500);
+}
+function searchIdeas(query) {
+  const cards = document.querySelectorAll('.idea-card');
+  cards.forEach(card => {
+    const text = card.textContent.toLowerCase();
+    card.style.opacity = text.includes(query.toLowerCase()) ? '1' : '0.2';
+  });
+}
+function submitIdea(e) {
+  e.preventDefault();
+  document.getElementById('submitIdeaModal').classList.add('hidden');
+  showToast('🎉 Idea submitted! Our team will review and feature it soon.', 'success', 5000);
+  e.target.reset();
+}
+</script>
+</body>
+</html>

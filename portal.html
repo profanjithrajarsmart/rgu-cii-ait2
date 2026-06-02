@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Training Portal | AI Tiruvizha 2026</title>
+  <meta name="description" content="Access the AI Tiruvizha 2026 Training Portal — learning resources, lab materials, and session recordings."/>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link rel="stylesheet" href="css/portal.css"/>
+</head>
+<body>
+<div class="star-field"></div>
+<div class="grid-overlay"></div>
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-brand">
+      <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" class="nav-univ-logo" style="height:38px; border-radius:6px; background:#fff; padding:2px;"/>
+      <div class="nav-logo">AI</div>
+      <div class="nav-brand-text">
+        <div class="title-en">AI Tiruvizha 2026</div>
+        <div class="title-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="events.html">Events</a><a href="register.html">Register</a>
+      <a href="instructions.html">Instructions</a><a href="portal.html" class="active">Portal</a><a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta"><a href="register.html" class="btn-nav-register">Register Now</a></div>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="index.html">🏠 Home</a><a href="events.html">📅 Events</a><a href="register.html">📝 Register</a>
+  <a href="portal.html">🔐 Portal</a><a href="contact.html">📩 Contact</a>
+</nav>
+
+<div class="page-wrapper">
+
+  <!-- Hero -->
+  <section class="page-hero portal-hero">
+    <div class="orb orb-1" style="top:-50px;right:5%;"></div>
+    <div class="container">
+      <div class="section-label" style="margin:0 auto 16px;">Student Training Portal</div>
+      <h1 class="page-hero-title">🔐 <span class="grad-text-purple">Learning Portal</span> Access</h1>
+      <p class="page-hero-subtitle">Access pre-event learning materials, lab resources, session recordings, and your personal dashboard. Login with your registration credentials.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:60px;">
+    <div class="container">
+      <div class="portal-layout">
+
+        <!-- Login Panel -->
+        <div class="portal-login-col">
+          <!-- Not logged in state -->
+          <div id="loginPanel">
+            <div class="glass-card portal-login-card fade-up">
+              <div class="plc-icon">🔐</div>
+              <h2 class="plc-title">Portal Login</h2>
+              <p class="plc-subtitle">Use your Registration ID and registered email to login.</p>
+
+              <div class="tab-nav portal-tabs">
+                <button class="tab-btn active" data-tab="loginTab" onclick="switchPortalTab('loginTab',this)">Login</button>
+                <button class="tab-btn" data-tab="firstTimeTab" onclick="switchPortalTab('firstTimeTab',this)">First Time?</button>
+              </div>
+
+              <!-- Login Tab -->
+              <div id="loginTab" class="portal-tab-content">
+                <form id="portalLoginForm" onsubmit="handlePortalLogin(event)">
+                  <div class="form-group">
+                    <label class="form-label" for="portalRegId">Registration ID *</label>
+                    <input type="text" id="portalRegId" class="form-control" placeholder="REG-AIT2026-XXXX" required/>
+                    <div class="form-hint">Received in your confirmation email</div>
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="portalEmail">Registered Email *</label>
+                    <input type="email" id="portalEmail" class="form-control" placeholder="yourname@example.com" required/>
+                  </div>
+                  <div class="form-group" style="margin-top:8px;">
+                    <label class="form-label checkbox-label">
+                      <input type="checkbox" class="form-check"/> <span>Remember me on this device</span>
+                    </label>
+                  </div>
+                  <button type="submit" class="btn btn-primary w-100" style="justify-content:center;margin-top:8px;">
+                    <span id="loginBtnText">🚀 Access Portal</span>
+                    <div class="spinner hidden" id="loginSpinner"></div>
+                  </button>
+                </form>
+                <div style="text-align:center;margin-top:16px;font-size:13px;color:var(--text-muted);">
+                  Not registered yet? <a href="register.html" style="color:var(--cyan);">Register here →</a>
+                </div>
+              </div>
+
+              <!-- First Time Tab -->
+              <div id="firstTimeTab" class="portal-tab-content hidden">
+                <div class="first-time-steps">
+                  <div class="ft-step">
+                    <div class="ft-num">1</div>
+                    <div><strong>Register</strong> on the registration page to get your unique Registration ID.</div>
+                  </div>
+                  <div class="ft-step">
+                    <div class="ft-num">2</div>
+                    <div><strong>Check your email</strong> for your confirmation with Registration ID (REG-AIT2026-XXXX).</div>
+                  </div>
+                  <div class="ft-step">
+                    <div class="ft-num">3</div>
+                    <div><strong>Login</strong> using your Registration ID + registered email address.</div>
+                  </div>
+                  <div class="ft-step">
+                    <div class="ft-num">4</div>
+                    <div><strong>Explore</strong> learning materials, track your progress, and prepare for the event!</div>
+                  </div>
+                </div>
+                <a href="register.html" class="btn btn-primary w-100 mt-24" style="justify-content:center;">Register Now — It's Free →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Logged In State (demo) -->
+          <div id="portalDashboard" class="hidden">
+            <div class="glass-card portal-user-card fade-up">
+              <div class="puc-header">
+                <div class="puc-avatar">P</div>
+                <div>
+                  <div class="puc-name" id="pucName">Priya Raghunathan</div>
+                  <div class="puc-id" id="pucId">REG-AIT2026-4512</div>
+                  <div class="badge badge-green mt-8">✅ Registered</div>
+                </div>
+              </div>
+              <div class="puc-stats">
+                <div class="puc-stat"><div class="puc-stat-num">3</div><div class="puc-stat-label">Modules Done</div></div>
+                <div class="puc-stat"><div class="puc-stat-num">62%</div><div class="puc-stat-label">Progress</div></div>
+                <div class="puc-stat"><div class="puc-stat-num">2</div><div class="puc-stat-label">Days to Go</div></div>
+              </div>
+              <div class="prog-bar-wrap">
+                <div class="prog-bar-label">Pre-Event Preparation</div>
+                <div class="prog-bar"><div class="prog-fill" style="width:62%"></div></div>
+                <div class="prog-pct">62% Complete</div>
+              </div>
+              <button onclick="handleLogout()" class="btn btn-secondary w-100 mt-16" style="justify-content:center;">Sign Out</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Portal Features -->
+        <div class="portal-content-col fade-up" data-delay="100">
+          <!-- Features Grid -->
+          <div class="section-label mb-16">Portal Features</div>
+          <h2 class="section-title mb-32">Everything You Need to <span>Prepare & Excel</span></h2>
+
+          <div class="portal-features-grid">
+            <div class="pf-card glass-card">
+              <div class="pf-icon">📚</div>
+              <h3 class="pf-title">Pre-Event Modules</h3>
+              <p class="pf-desc">5 curated learning modules covering Python, ML, Deep Learning, NLP, and GenAI. Complete before June 4th.</p>
+              <div class="pf-meta"><span class="badge badge-blue">5 Modules</span><span class="badge badge-cyan">Self-paced</span></div>
+            </div>
+            <div class="pf-card glass-card">
+              <div class="pf-icon">💻</div>
+              <h3 class="pf-title">Lab Notebooks</h3>
+              <p class="pf-desc">Download Jupyter/Colab notebooks for all workshop sessions. Pre-loaded with datasets and starter code.</p>
+              <div class="pf-meta"><span class="badge badge-purple">10+ Notebooks</span><span class="badge badge-green">Ready to Run</span></div>
+            </div>
+            <div class="pf-card glass-card">
+              <div class="pf-icon">🎬</div>
+              <h3 class="pf-title">Session Recordings</h3>
+              <p class="pf-desc">Missed a session? Access HD recordings within 2 hours of each session ending. Available for 30 days post-event.</p>
+              <div class="pf-meta"><span class="badge badge-blue">HD Video</span><span class="badge badge-cyan">Subtitled</span></div>
+            </div>
+            <div class="pf-card glass-card">
+              <div class="pf-icon">📊</div>
+              <h3 class="pf-title">Progress Tracker</h3>
+              <p class="pf-desc">Track your learning journey, module completion, quiz scores, and event attendance all in one dashboard.</p>
+              <div class="pf-meta"><span class="badge badge-purple">Real-time</span><span class="badge badge-green">Gamified</span></div>
+            </div>
+            <div class="pf-card glass-card">
+              <div class="pf-icon">📜</div>
+              <h3 class="pf-title">E-Certificate Download</h3>
+              <p class="pf-desc">Download your participation certificate instantly after the event. Blockchain-verified and shareable on LinkedIn.</p>
+              <div class="pf-meta"><span class="badge badge-blue">Post-Event</span><span class="badge badge-cyan">Verified</span></div>
+            </div>
+            <div class="pf-card glass-card">
+              <div class="pf-icon">💬</div>
+              <h3 class="pf-title">Discussion Forum</h3>
+              <p class="pf-desc">Connect with fellow participants, ask questions, form hackathon teams, and collaborate on ideas before the event.</p>
+              <div class="pf-meta"><span class="badge badge-purple">Community</span><span class="badge badge-green">Live</span></div>
+            </div>
+          </div>
+
+          <!-- Learning Path -->
+          <div class="learning-path-card glass-card mt-32">
+            <h3 class="lp-title">📖 Pre-Event Learning Path</h3>
+            <p class="lp-subtitle">Complete these 5 modules before 04 June 2026 to get the most out of AI Tiruvizha!</p>
+            <div class="lp-modules">
+              <div class="lp-module completed">
+                <div class="lpm-check">✓</div>
+                <div class="lpm-info">
+                  <div class="lpm-name">Module 1: Python for AI</div>
+                  <div class="lpm-meta">NumPy · Pandas · Matplotlib · 2 hours</div>
+                </div>
+                <span class="badge badge-green">Done</span>
+              </div>
+              <div class="lp-module completed">
+                <div class="lpm-check">✓</div>
+                <div class="lpm-info">
+                  <div class="lpm-name">Module 2: ML Fundamentals</div>
+                  <div class="lpm-meta">Regression · Classification · Clustering · 3 hours</div>
+                </div>
+                <span class="badge badge-green">Done</span>
+              </div>
+              <div class="lp-module active">
+                <div class="lpm-check lpm-active">▶</div>
+                <div class="lpm-info">
+                  <div class="lpm-name">Module 3: Deep Learning Basics</div>
+                  <div class="lpm-meta">Neural Networks · CNN · Transfer Learning · 4 hours</div>
+                </div>
+                <span class="badge badge-blue">In Progress</span>
+              </div>
+              <div class="lp-module">
+                <div class="lpm-check lpm-locked">🔒</div>
+                <div class="lpm-info">
+                  <div class="lpm-name">Module 4: NLP & Transformers</div>
+                  <div class="lpm-meta">BERT · GPT · Prompt Engineering · 3 hours</div>
+                </div>
+                <span class="badge badge-purple">Locked</span>
+              </div>
+              <div class="lp-module">
+                <div class="lpm-check lpm-locked">🔒</div>
+                <div class="lpm-info">
+                  <div class="lpm-name">Module 5: Generative AI & Deployment</div>
+                  <div class="lpm-meta">GenAI · Streamlit · HuggingFace · 3 hours</div>
+                </div>
+                <span class="badge badge-purple">Locked</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Setup Guide -->
+          <div class="setup-card glass-card mt-24">
+            <h3 class="setup-title">⚙️ Environment Setup Guide</h3>
+            <p class="setup-subtitle">Set up your laptop before arriving at the event. Takes ~30 minutes.</p>
+            <div class="setup-steps-grid">
+              <div class="setup-step">
+                <div class="ss-num">1</div>
+                <div class="ss-info">
+                  <div class="ss-title">Install Python 3.11+</div>
+                  <code class="ss-code">python.org/downloads</code>
+                </div>
+              </div>
+              <div class="setup-step">
+                <div class="ss-num">2</div>
+                <div class="ss-info">
+                  <div class="ss-title">Install required packages</div>
+                  <code class="ss-code">pip install numpy pandas scikit-learn tensorflow</code>
+                </div>
+              </div>
+              <div class="setup-step">
+                <div class="ss-num">3</div>
+                <div class="ss-info">
+                  <div class="ss-title">Setup Google Colab</div>
+                  <code class="ss-code">colab.research.google.com</code>
+                </div>
+              </div>
+              <div class="setup-step">
+                <div class="ss-num">4</div>
+                <div class="ss-info">
+                  <div class="ss-title">Create Hugging Face Account</div>
+                  <code class="ss-code">huggingface.co/join</code>
+                </div>
+              </div>
+            </div>
+            <a href="#" class="btn btn-secondary mt-16" onclick="showToast('Setup guide PDF downloaded!','success')">
+              📥 Download Full Setup Guide (PDF)
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="Picture/rgu logo ok 002.jpg" alt="Rathinam Global University Logo" style="height:44px; border-radius:6px; margin-bottom:16px; background:#fff; padding:3px; display:inline-block;"/>
+        <div class="footer-brand-name">AI Tiruvizha 2026</div>
+        <div class="footer-brand-ta">செயற்கை நுண்ணறிவுத் திருவிழா</div>
+        <p class="footer-desc">Rathinam Global University · School of QSC & AI · CII</p>
+      </div>
+      <div class="footer-col"><h4>Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="events.html">Events</a><a href="register.html">Register</a><a href="portal.html">Portal</a></div></div>
+      <div class="footer-col"><h4>Resources</h4><div class="footer-links"><a href="instructions.html">Instructions</a><a href="ideas.html">Idea Bank</a><a href="gallery.html">Gallery</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="mailto:aitiruvizha@rathinam.in">aitiruvizha@rathinam.in</a><a href="tel:+914224541414">+91 422 454 1414</a></div></div>
+    </div>
+    <div class="footer-bottom"><div>© 2026 Rathinam Global University. AI Tiruvizha 2026.</div></div>
+  </div>
+</footer>
+<button id="backToTop" class="back-to-top">↑</button>
+<script src="js/main.js"></script>
+<script src="js/portal.js"></script>
+</body>
+</html>
